@@ -81,7 +81,7 @@ Results
 
 The model performs strongly for spam classification with high accuracy and generalization.
 
-▶ How to Run the Project
+How to Run the Project
 Option 1: Google Colab (Recommended)
 
 Upload the .ipynb file or open directly via Drive
